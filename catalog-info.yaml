@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: green-stock
+  description: "Tracks the green coffee in BeanScale storage"
+  annotations:
+    github.com/project-slug: thschue/green-stock
+    backstage.io/kubernetes-id: green-stock
+  links:
+    - url: https://green-stock.i.learncloudnative.eu
+      title: green-stock
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/beanscale-developers

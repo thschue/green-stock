@@ -1,0 +1,10 @@
+apiVersion: platform.learncloudnative.eu/v1alpha1
+kind: WebApplication
+metadata:
+  name: green-stock
+  labels:
+    backstage.io/kubernetes-id: green-stock
+spec:
+  image: ghcr.io/thschue/green-stock:main
+  host: green-stock.i.learncloudnative.eu
+  auth: false
